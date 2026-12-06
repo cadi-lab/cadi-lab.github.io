@@ -59,4 +59,22 @@ permalink: /join/
   </div>
 </div>
 
+
+<div id="lab-forms" style="margin-top: 2.5rem; padding: 1.5rem 1.75rem; background: var(--card-bg); border: 1px solid var(--border); border-radius: 12px;">
+  <h2 style="margin-top: 0; margin-bottom: 0.6rem; font-size: 1.25rem;">
+    <i class="fa-solid fa-file-signature" style="color: var(--secondary); margin-right: 0.4rem;"></i> For Lab Members: Research Data NDA Form
+  </h2>
+  <p style="color: var(--text-muted); line-height: 1.75; margin-bottom: 1.1rem;">
+    Before working with any proprietary or restricted research dataset in CADI Lab, lab members (M.S. students, Ph.D. students, and research assistants) must complete, sign, and return our standard Research Data Confidentiality and Non-Disclosure Agreement (NDA) to the PI via NTHU email.
+  </p>
+  <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+    <a href="{{ '/assets/forms/CADI_Lab_Research_Data_NDA_Form.pdf' | relative_url }}" target="_blank" class="btn btn-sm btn-primary">
+      <i class="fa-solid fa-file-pdf"></i> Download NDA Form (PDF)
+    </a>
+    <a href="{{ '/assets/forms/CADI_Lab_Research_Data_NDA_Form.docx' | relative_url }}" class="btn btn-sm btn-outline">
+      <i class="fa-solid fa-file-word"></i> Download NDA Form (Word)
+    </a>
+  </div>
+</div>
+
 </div>
